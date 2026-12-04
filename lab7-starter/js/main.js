@@ -3,7 +3,7 @@ const pageTitle = document.querySelector("#pageTitle");
 pageTitle.textContent = "A Little Latte";
 
 const note = document.querySelector("#note");
-note.textContent = "Welcome to A Little Latte! Save your favourite items for when your're running lat(t)e for class!";
+note.textContent = "Welcome to A Little Latte! Save your favourite items for when you're running lat(t)e for class!";
 const noteBtn = document.querySelector("#noteBtn");
 
 noteBtn.addEventListener("click", () => {
@@ -50,7 +50,6 @@ tourList.innerHTML = items.map(cardHTML).join("");
 
 const savedIds = [];
 const savedCount = document.querySelector("#savedCount");
-savedCount.textContent = savedIds.length;
 
 tourList.addEventListener("click", (event) => {
     const btn = (event.target.closest(".save-btn"));
